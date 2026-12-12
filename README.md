@@ -30,7 +30,7 @@ available through ModelScope.
 | :--- | :--- | :---: |
 | Sugarcane Pan-transcriptome (Srufi.combined.spliced.*) | Final reference files generated from pan-transcriptome construction | [ModelScope](https://www.modelscope.cn/datasets/a1122223su11/Sugarcane_Final_Reference/tree/master) |
 | SGG v1.1 – Graph Pangenome Index (SGG1.1.combined.*) | Index files for the sugarcane graph-based pangenome | [ModelScope](https://www.modelscope.cn/datasets/seaward901/sugarcane_graph-pangenome_index/files) |
-| SGG v1.0 – Chromosome-level Pangenome (Saccharum_merged.gfa.gz) | Chromosome-level sugarcane pangenome resources | [ModelScope](https://www.modelscope.cn/datasets/a1122223su11/Sugarcane_Final_Reference/tree/master) |
+| Chromosome-level Pangenome (Saccharum_merged.gfa.gz) | Chromosome-level sugarcane pangenome resources | [ModelScope](https://www.modelscope.cn/datasets/a1122223su11/Sugarcane_Final_Reference/tree/master) |
 
 
 These resources are also available for download from the [Sugarcane Database](https://sugarcane.gxu.edu.cn/scdb/download).
